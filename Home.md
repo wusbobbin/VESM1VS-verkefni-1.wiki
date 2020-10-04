@@ -1,7 +1,6 @@
-þetta case er gert til að hlífa arduino frá skemmd eða hnjaski.
+þetta case er gert til að hlífa arduino frá skemmd eða hnjaski. ég notaði tinkercad til að gera boxið.
 mælingarnar á lokinu eru 95.50 mm og 77mm og mælingarnar á botninum eru 82.80mm og 65mm.
-fyrsta
-föstudaginn 11/9/2020, ég búði til boxið frá scratch af því það fyrsta eyddist, og ég fékk mikla hjálp.
+föstudaginn 11/9/2020 búði ég til boxið frá scratch af því það fyrsta eyddist, og ég fékk mikla hjálp.
 [boxið á tinkercad](https://www.tinkercad.com/things/1GowEdxwdWa-verkefni-1-daniel-stefan)
 helstu vandamálin voru að láta boxið vera nógu stórt svo að arduino kæmist fyrir en ekki of stórt heldur. annað vandamál var að láta lokið komast á botninn en ég fékk hjálp með það. ég notaði einfaldlega box model og breytti stærð eftir hversu stór arduinoinn er, og setti svo holu í það sem var sírka jafn langt og breitt og arduinoinn. svo gerði ég eins með lokið nemá eg gerði það stærri svo það kæmist ofan á botninn.
 [mynd af boxinu](https://previews.dropbox.com/p/thumb/AA9HQVl0dLEvnVt_cKorsiUMW5T51PMadq-O5A8KphVex0jSb-6AjwsUTVDwIdvKLEitqzH8LoMMey_XcbJZtr3DFuFPxupS9Dn12llE1970mTORYlSj-oBzFxTetva9F5Vpa9D3H43p35Vr7x7IiXZgUkEcJ0Au0LNiCVNYzkG9bTmL2sBKG9WggbjnLaURhZqo-_PfMOyLD5Ob4b9rfvofsG-NTAlT5WxZ4gGMnXA8P0NrPVu4pxutA1_ZocXkxO8_K1hgXe3WzoXRceOHTB16wARLEVmHkfSsDeup-te8VAIRWlwfgdPs_AN15YFqba5SgzJD1Wn7ugIelB0YKL3sLFKznKqarBteHQbTPSvu9YhDF3cHHgxFHeWEFMu_4WqIVQ0rrel_0xzqppekeM2voI2I9bB6cMn5G51k_2VL7g/p.jpeg?fv_content=true&size_mode=5)
